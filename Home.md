@@ -1,5 +1,3 @@
-# README #
-
 This is example project demonstrating creation of JMeter script via Java API followed by execution. Also you are able to run existing JMeter script with Java code.
 
 This example of JMeter script via Java API covers:
